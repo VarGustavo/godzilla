@@ -1,5 +1,10 @@
 {
-  "dependencies": {
-    "package.json": "^2.0.1"
-  }
+	"name":"versionamento_3_ano",
+	"version":"1.0.0",
+	"scripts":{
+		"release":"standard-version"
+	},
+	"devDependencies":{
+		"standard-version":"^9.5.0"
+		}
 }
